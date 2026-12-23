@@ -1,0 +1,28 @@
+services:
+  # Container 1: the flash card website
+  web:
+    build: .
+    image: jadefoxprime/devcards:1.0
+    ports:
+      - "8000:8000"
+    depends_on:
+      - redis
+    networks:
+      - app-net
+
+  # Container 2: the database that saves the count
+  redis:
+    image: redis:8-alpine
+    command: redis-server --appendonly yes
+    volumes:
+      - redis-data:/data
+    networks:
+      - app-net
+
+# Keeps the count safe when containers are deleted
+volumes:
+  redis-data:
+
+# Lets the two containers talk to each other
+networks:
+  app-net:
