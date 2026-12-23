@@ -60,7 +60,7 @@ Then open <http://localhost:8000>.
 
 ## How to build and run it
 
-To build the image from the `Dockerfile` yourself, then start the app:
+You need to  build the image from the `Dockerfile` then you start the app with the commands below:
 
 ```bash
 docker compose build
@@ -128,6 +128,6 @@ The image is public and can be downloaded with:
 docker pull jadefoxprime/devcards:1.0
 ```
 
-The app needs Redis, so use Docker Compose to run it.
+The app needs Redis, Docker Compose was used to run it.
 
 ![Docker Hub repository](screenshots/dockerhub-repository.png)
