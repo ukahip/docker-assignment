@@ -2,8 +2,6 @@
 
 DevCards is a small website for learning DevOps terms, built with Python and Flask, and run with Docker Compose.
 
-- **Docker Hub:** <https://hub.docker.com/r/jadefoxprime/devcards>
-- **GitHub:** <https://github.com/ukahip/docker-assignment>
 
 ![The app running](screenshots/app-running.png)
 
