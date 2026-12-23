@@ -1,11 +1,37 @@
-# DevOps Flash Cards
+# DevCards: DevOps Flash Cards
 
-A small website for learning DevOps terms, built with Python and Flask, and run with Docker Compose.
+DevCards is a small website for learning DevOps terms, built with Python and Flask, and run with Docker Compose.
 
 - **Docker Hub:** <https://hub.docker.com/r/jadefoxprime/devcards>
 - **GitHub:** <https://github.com/ukahip/docker-assignment>
 
 ![The app running](screenshots/app-running.png)
+
+## Project structure
+
+```text
+devcards/                          # the folder is called docker-assignment when you clone it
+│
+├── app.py                         # the website and the flash cards
+├── requirements.txt               # the Python packages it needs
+├── Dockerfile                     # the steps to build the image
+├── compose.yaml                   # starts the website and the database
+├── README.md
+│
+└── screenshots/
+    ├── app-running.png
+    ├── container-running.png
+    ├── docker-build.png
+    ├── docker-compose.png
+    ├── docker-compose-up.png
+    ├── docker-hub-push.png
+    ├── docker-images.png
+    ├── docker-network.png
+    ├── docker-volumes.png
+    ├── dockerhub-repository.png
+    ├── volume-after-restart.png
+    └── volume-test.png
+```
 
 ## What the application does
 
@@ -107,15 +133,3 @@ docker pull jadefoxprime/devcards:1.0
 The app needs Redis, so use Docker Compose to run it.
 
 ![Docker Hub repository](screenshots/dockerhub-repository.png)
-
-## Project structure
-
-```text
-docker-assignment/
-├── app.py
-├── requirements.txt
-├── Dockerfile
-├── compose.yaml
-├── README.md
-└── screenshots/
-```
