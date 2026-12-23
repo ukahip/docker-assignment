@@ -10,12 +10,12 @@ DevCards is a small website for learning DevOps terms, built with Python and Fla
 ## Project structure
 
 ```text
-devcards/                          # the folder is called docker-assignment when you clone it
+devcards/                         
 │
-├── app.py                         # the website and the flash cards
-├── requirements.txt               # the Python packages it needs
-├── Dockerfile                     # the steps to build the image
-├── compose.yaml                   # starts the website and the database
+├── app.py                       
+├── requirements.txt               
+├── Dockerfile                     
+├── compose.yaml                  
 ├── README.md
 │
 └── screenshots/
