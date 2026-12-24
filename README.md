@@ -131,3 +131,19 @@ docker pull jadefoxprime/devcards:1.0
 The app uses Redis and Docker Compose is used to run it.
 
 ![Docker Hub repository](screenshots/dockerhub-repository.png)
+
+cat >> README.md <<'EOF'
+
+## What I learned
+
+An image contains the app, which was written in Python for this assignment, while a container is the running copy of the image.
+
+I was surprised because I assumed the count would be lost when I deleted the containers. I discovered that Redis saves the count in a volume each time I click "I learned this", and the volume is kept outside the container. I observed the following when I ran these commands:
+
+```bash
+docker compose down      # kept my count
+docker compose down -v   # wiped my count, because it also deletes the volume
+```
+
+I had issues uploading my image to Docker Hub. It didn't work at first because I had to put my Docker Hub username in the image name in the compose.yaml file. After I changed it and built the image again, I could upload it.
+EOF
