@@ -120,7 +120,7 @@ Browser --> localhost:8000 --> web --> redis --> redis-data volume
 
 ![Docker networks](screenshots/docker-network.png)
 
-## Docker Hub
+## Docker Hub Link: https://hub.docker.com/r/jadefoxprime/devcards
 
 The image is public and can be downloaded with:
 
