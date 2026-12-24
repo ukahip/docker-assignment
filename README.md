@@ -132,13 +132,13 @@ The app uses Redis and Docker Compose is used to run it.
 
 ![Docker Hub repository](screenshots/dockerhub-repository.png)
 
-cat >> README.md <<'EOF'
-
 ## What I learned
 
 An image contains the app, which was written in Python for this assignment, while a container is the running copy of the image.
 
-I was surprised because I assumed the count would be lost when I deleted the containers. I discovered that Redis saves the count in a volume each time I click "I learned this", and the volume is kept outside the container. I observed the following when I ran these commands:
+I wanted to understand how the app kept the count after I clicked "I learned this", so I deleted the containers to test it. I discovered that Redis saves the count in a volume each time I click "I learned this". Docker keeps the volume outside the containers, so the count is still there even after the Redis container is deleted.
+
+I also discovered the difference between these two commands:
 
 ```bash
 docker compose down      # kept my count
