@@ -128,6 +128,6 @@ The image is public and can be downloaded with:
 docker pull jadefoxprime/devcards:1.0
 ```
 
-The app needs Redis, Docker Compose was used to run it.
+The app uses Redis and Docker Compose is used to run it.
 
 ![Docker Hub repository](screenshots/dockerhub-repository.png)
