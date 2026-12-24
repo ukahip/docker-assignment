@@ -5,10 +5,10 @@ from flask import Flask, redirect, render_template_string, request, url_for
 
 app = Flask(__name__)
 
-# Connect to the database container. "redis" is its name in compose.yaml.
+# Connect to the database container, the database container is Redis
 database = redis.Redis(host="redis", decode_responses=True)
 
-# The flash cards. To add one, copy a whole block from { to }, and change the words.
+# The flash cards showing each DevOps Topic
 CARDS = [
 
     # ---------- DevOps basics ----------
@@ -344,7 +344,7 @@ CARDS = [
 ]
 
 
-# How the page looks. Change the three colours at the top to make it your own.
+# My Colour Scheme
 PAGE = """
 <!doctype html>
 <html lang="en">
@@ -466,7 +466,7 @@ PAGE = """
 """
 
 
-# The home page: show one random card, but never the same one twice in a row.
+# The home page: show one random card, and it shouldn't be repeated
 @app.route("/")
 def home():
     last = request.args.get("last")
@@ -475,7 +475,7 @@ def home():
     return render_template_string(PAGE, card=card, count=count)
 
 
-# The button: add 1 to the saved count, then show another card.
+# The button: add 1 to the saved count, then show another card, Redis stores the increment
 @app.route("/learned", methods=["POST"])
 def learned():
     database.incr("learned")
